@@ -1,4 +1,4 @@
-# ark-pzpi-23-4-rybalko-ihor
+# ark-pzpi-23-4-danylenko-nazar
 
 ПЗПІ-23-4  
 
